@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T17:12:13.221460+00:00",
+  "generated_at": "2026-11-30T18:09:38.926588+00:00",
   "framework": [
     "narrative_fit",
     "dilution",
@@ -13,7 +13,7 @@
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "sector": "Technology",
-      "price": 348.215,
+      "price": 354.82,
       "overall_score": 1.4,
       "overall_max": 2,
       "factors": {
@@ -26,7 +26,7 @@
         "dilution": {
           "score": 2,
           "detail": "Buying back shares (shrinking float)",
-          "raw": -2.93
+          "raw": -3.75
         },
         "usage": {
           "score": 1,
@@ -39,19 +39,19 @@
         "volume_legitimacy": {
           "score": 2,
           "detail": "Normal short interest",
-          "raw": 1.0
+          "raw": 0.99
         },
         "team_backers": {
           "score": 2,
           "detail": "Heavy institutional backing",
-          "raw": 66.49
+          "raw": 66.5
         },
         "valuation": {
           "score": 0,
           "detail": "Expensive vs peers",
           "raw": {
-            "pe": 38.776726,
-            "peer_median_pe": 20.43
+            "pe": 39.20663,
+            "peer_median_pe": 20.41
           }
         }
       }
@@ -60,8 +60,8 @@
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "sector": "Technology",
-      "price": 166.2901,
-      "overall_score": 1.8,
+      "price": 151.63,
+      "overall_score": 2,
       "overall_max": 2,
       "factors": {
         "narrative_fit": {
@@ -71,9 +71,9 @@
           "manual": true
         },
         "dilution": {
-          "score": 1,
-          "detail": "Roughly flat",
-          "raw": -0.99
+          "score": 2,
+          "detail": "Buying back shares (shrinking float)",
+          "raw": -2.33
         },
         "usage": {
           "score": 2,
@@ -86,19 +86,19 @@
         "volume_legitimacy": {
           "score": 2,
           "detail": "Normal short interest",
-          "raw": 1.21
+          "raw": 1.32
         },
         "team_backers": {
           "score": 2,
           "detail": "Heavy institutional backing",
-          "raw": 71.59
+          "raw": 71.6
         },
         "valuation": {
           "score": 2,
           "detail": "Cheap vs peers",
           "raw": {
-            "pe": 17.86145,
-            "peer_median_pe": 68.83
+            "pe": 16.165245,
+            "peer_median_pe": 67.4
           }
         }
       }
@@ -107,7 +107,7 @@
       "ticker": "JPM",
       "name": "JP Morgan Chase & Co.",
       "sector": "Financial Services",
-      "price": 318.315,
+      "price": 324.5423,
       "overall_score": 1.6,
       "overall_max": 2,
       "factors": {
@@ -144,8 +144,8 @@
           "score": 1,
           "detail": "In line with peers",
           "raw": {
-            "pe": 13.352139,
-            "peer_median_pe": 11.69
+            "pe": 13.350157,
+            "peer_median_pe": 11.66
           }
         }
       }
