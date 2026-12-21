@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:17:36.371118+00:00",
+  "generated_at": "2026-12-21T14:02:47.559901+00:00",
   "framework": [
     "narrative_fit",
     "dilution",
@@ -13,7 +13,7 @@
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "sector": "Technology",
-      "price": 332.67,
+      "price": 337.76,
       "overall_score": 1.4,
       "overall_max": 2,
       "factors": {
@@ -26,7 +26,7 @@
         "dilution": {
           "score": 2,
           "detail": "Buying back shares (shrinking float)",
-          "raw": -4.07
+          "raw": -2.7
         },
         "usage": {
           "score": 1,
@@ -50,8 +50,8 @@
           "score": 0,
           "detail": "Expensive vs peers",
           "raw": {
-            "pe": 37.045662,
-            "peer_median_pe": 18.13
+            "pe": 36.59372,
+            "peer_median_pe": 19.11
           }
         }
       }
@@ -60,8 +60,8 @@
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "sector": "Technology",
-      "price": 123.62,
-      "overall_score": 1.8,
+      "price": 141.22,
+      "overall_score": 2,
       "overall_max": 2,
       "factors": {
         "narrative_fit": {
@@ -71,9 +71,9 @@
           "manual": true
         },
         "dilution": {
-          "score": 1,
-          "detail": "Roughly flat",
-          "raw": -1.59
+          "score": 2,
+          "detail": "Buying back shares (shrinking float)",
+          "raw": -4.51
         },
         "usage": {
           "score": 2,
@@ -97,8 +97,8 @@
           "score": 2,
           "detail": "Cheap vs peers",
           "raw": {
-            "pe": 13.278195,
-            "peer_median_pe": 62.34
+            "pe": 14.802936,
+            "peer_median_pe": 75.68
           }
         }
       }
@@ -107,7 +107,7 @@
       "ticker": "JPM",
       "name": "JP Morgan Chase & Co.",
       "sector": "Financial Services",
-      "price": 294.09,
+      "price": 304.23,
       "overall_score": 1.6,
       "overall_max": 2,
       "factors": {
@@ -138,14 +138,14 @@
         "team_backers": {
           "score": 2,
           "detail": "Heavy institutional backing",
-          "raw": 75.58
+          "raw": 75.6
         },
         "valuation": {
           "score": 1,
           "detail": "In line with peers",
           "raw": {
-            "pe": 12.33599,
-            "peer_median_pe": 10.88
+            "pe": 12.6236515,
+            "peer_median_pe": 11.42
           }
         }
       }
